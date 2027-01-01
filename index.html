@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#0070c0">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M24 2 43 13v22L24 46 5 35V13z' fill='%230070c0' stroke='%23dce9f5' stroke-width='2'/%3E%3Cpath d='M14 19h19l-6-6' stroke='%23ffffff' stroke-width='5'/%3E%3Cpath d='M34 29H15l6 6' stroke='%23dce9f5' stroke-width='5'/%3E%3C/svg%3E">
+    <title>CS2 Steam Market Fee Calculator – What You Receive</title>
+    <meta name="description" content="Free CS2 Steam Community Market fee calculator. Enter what the buyer pays or what you want to receive, add your skins and cases, and see your total after fees.">
+    <link rel="canonical" href="https://hasanwebpro.github.io/steam-fee-calculator/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Steam Fee Calculator">
+    <meta property="og:title" content="CS2 Steam Market Fee Calculator – What You Receive">
+    <meta property="og:description" content="Free CS2 Steam Community Market fee calculator. Enter what the buyer pays or what you want to receive, add your skins and cases, and see your total after fees.">
+    <meta property="og:url" content="https://hasanwebpro.github.io/steam-fee-calculator/">
+    <meta property="og:image" content="https://hasanwebpro.github.io/steam-fee-calculator/og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "CS2 Steam Market Fee Calculator", "url": "https://hasanwebpro.github.io/steam-fee-calculator/", "description": "Free CS2 Steam Community Market fee calculator. Enter what the buyer pays or what you want to receive, add your skins and cases, and see your total after fees.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>This calculator needs JavaScript.</noscript>
+    <section class="about">
+      <h2>How the CS2 Steam Market fee is calculated</h2>
+      <p>When you sell a CS2 skin, case or agent on the Steam Community Market, the buyer pays your price plus two fees, each worked out on the amount you receive:</p>
+      <ul>
+        <li><strong>Steam transaction fee:</strong> 5%, rounded down, at least $0.01.</li>
+        <li><strong>CS2 game fee:</strong> 10%, rounded down, at least $0.01.</li>
+      </ul>
+      <table>
+        <caption>Examples</caption>
+        <thead><tr><th>Buyer pays</th><th>Steam fee</th><th>CS2 fee</th><th>You receive</th></tr></thead>
+        <tbody>
+          <tr><td>$1.00</td><td>$0.04</td><td>$0.08</td><td>$0.88</td></tr>
+          <tr><td>$5.00</td><td>$0.21</td><td>$0.43</td><td>$4.36</td></tr>
+          <tr><td>$10.00</td><td>$0.43</td><td>$0.87</td><td>$8.70</td></tr>
+          <tr><td>$100.00</td><td>$4.34</td><td>$8.69</td><td>$86.97</td></tr>
+        </tbody>
+      </table>
+      <h3>How much do I list an item for to receive $1.00?</h3>
+      <p>The buyer pays $1.15: your $1.00, a $0.05 Steam fee and a $0.10 CS2 fee.</p>
+      <h3>What is the lowest price on the Steam Market?</h3>
+      <p>$0.03. You receive $0.01 and each fee takes its $0.01 minimum.</p>
+      <h3>Are my items saved?</h3>
+      <p>Yes, in your own browser. Nothing is sent to a server and no account is needed.</p>
+      <p class="note">This is an independent tool, not affiliated with or endorsed by Valve or Steam.</p>
+    </section>
+    <script src="vendor/react.production.min.js"></script>
+    <script src="vendor/react-dom.production.min.js"></script>
+    <script src="fees.js"></script>
+    <script src="storage.js"></script>
+    <script src="preset.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
